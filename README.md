@@ -179,6 +179,7 @@ General workflow tools, not code-specific.
 **Model-invoked**
 
 - **[grilling](./skills/productivity/grilling/SKILL.md)** — Interview the user relentlessly about a plan or design until every branch of the decision tree is resolved. The reusable loop behind `grill-me` and `grill-with-docs`.
+- **[fable-prompt-builder](./skills/productivity/fable-prompt-builder/SKILL.md)** — Turn a rough task description into one goal-focused, ready-to-paste prompt for Claude Fable 5, resisting the over-instruction that degrades Fable's output.
 
 ### Misc
 
